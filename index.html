@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopLite — Trang chủ</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<!-- NAVBAR -->
+<header>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Shop<span>Lite</span></a>
+
+      <div class="nav-right">
+        <a href="index.html" class="active">Trang chủ</a>
+        <a href="register.html" class="btn-register">Đăng ký</a>
+        <a href="cart.html" class="cart-btn">
+          <i class="bi bi-bag"></i> 
+          <span class="cart-badge">0</span>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <nav class="mobile-menu" id="mobile-menu">
+    <a href="index.html">Trang chủ</a>
+    <a href="register.html">Đăng ký</a>
+    <a href="cart.html">Giỏ hàng</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <span class="hero-eyebrow">Mua sắm thông minh</span>
+    <h1>Sản phẩm chất lượng,<br>giá cả hợp lý</h1>
+    <p>Khám phá hàng ngàn sản phẩm từ các thương hiệu uy tín. Giao hàng nhanh, đổi trả dễ dàng.</p>
+    <div class="hero-actions">
+      <a href="#products" class="btn-primary">Xem sản phẩm</a>
+      <a href="register.html" class="btn-outline">Đăng ký ngay</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTROLS -->
+<div class="controls-bar" id="controls-bar" style="display:none">
+  <div class="search-wrap">
+    <i class="bi bi-search"></i>
+    <input type="text" id="search-input" placeholder="Tìm kiếm sản phẩm..." autocomplete="off" />
+  </div>
+  <select class="filter-select" id="category-filter">
+    <option value="">Tất cả danh mục</option>
+  </select>
+  <select class="sort-select" id="sort-select">
+    <option value="">Sắp xếp</option>
+    <option value="price-asc">Giá tăng dần</option>
+    <option value="price-desc">Giá giảm dần</option>
+    <option value="name-asc">Tên A→Z</option>
+    <option value="name-desc">Tên Z→A</option>
+    <option value="rating">Đánh giá cao</option>
+  </select>
+</div>
+
+<!-- PRODUCTS -->
+<main class="section" id="products">
+  <div class="section-header">
+    <h2>Sản phẩm nổi bật</h2>
+    <span class="results-count" id="results-count"></span>
+  </div>
+  <div class="product-grid" id="product-grid"><!-- skeleton / cards here --></div>
+  <div class="pagination" id="pagination"></div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo">Shop<span>Lite</span></div>
+        <p>Nền tảng mua sắm trực tuyến hiện đại, nhanh chóng và tiện lợi.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Điều hướng</h4>
+        <ul>
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="cart.html">Giỏ hàng</a></li>
+          <li><a href="register.html">Đăng ký</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Hỗ trợ</h4>
+        <ul>
+          <li><a href="#">Chính sách đổi trả</a></li>
+          <li><a href="#">Liên hệ</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 ShopLite. Được xây dựng với ❤️</span>
+      <a href="https://fakestoreapi.com" target="_blank">Dữ liệu: Fake Store API</a>
+    </div>
+  </div>
+</footer>
+
+<div id="toast-container"></div>
+
+<script type="module" src="js/home.js"></script>
+</body>
+</html>
